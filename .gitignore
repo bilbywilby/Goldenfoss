@@ -1,5 +1,3 @@
-
-env_audit_*.txt
 .env
 .env.*
 *.log
